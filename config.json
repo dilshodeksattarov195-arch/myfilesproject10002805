@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "clusterctringify",
+        "uuid": 15640680,
+        "checksum": "pmed1"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
